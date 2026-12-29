@@ -1,0 +1,62 @@
+[
+  {
+    "text": "## Hospitalization Coverage\nThe example policy covers eligible inpatient hospitalization expenses up to $5,000 per policy year, subject to the policy terms and exclusions.",
+    "source": "sample_policy.txt",
+    "chunk": 0
+  },
+  {
+    "text": "## Required Documents\nA hospitalization claim must include an itemized hospital bill, discharge summary, proof of identity, and a completed claim form.",
+    "source": "sample_policy.txt",
+    "chunk": 1
+  },
+  {
+    "text": "## Outpatient Consultations\nOutpatient consultations are not covered under this example policy.",
+    "source": "sample_policy.txt",
+    "chunk": 2
+  },
+  {
+    "text": "## Prescription Medicines\nPrescription medicines purchased outside an eligible inpatient hospitalization are not covered under this example policy.",
+    "source": "sample_policy.txt",
+    "chunk": 3
+  },
+  {
+    "text": "## Chronic Conditions\nRoutine outpatient treatment for chronic conditions, including diabetes management, is not covered under this example policy. Insulin purchased for routine home use is not covered.",
+    "source": "sample_policy.txt",
+    "chunk": 4
+  },
+  {
+    "text": "## Diagnosis-Specific Limits\nThe example policy does not define separate coverage limits for individual diagnoses. Eligible inpatient hospitalization expenses share the annual limit of $5,000.",
+    "source": "sample_policy.txt",
+    "chunk": 5
+  },
+  {
+    "text": "## Exclusions\nCosmetic procedures that are not medically necessary are excluded under this example policy.",
+    "source": "sample_policy.txt",
+    "chunk": 6
+  },
+  {
+    "text": "## Claim Review\nIf a required document is missing, request the missing document before completing the claim assessment. A missing document or unusual claim pattern alone does not prove fraud.",
+    "source": "sample_policy.txt",
+    "chunk": 7
+  },
+  {
+    "text": "## Fraud Review\nPotential fraud indicators must be reviewed by an authorized human reviewer. An unusual claim pattern is a reason for further review, not proof of fraud.",
+    "source": "sample_policy.txt",
+    "chunk": 8
+  },
+  {
+    "text": "## Policy Limitations\nCoverage depends on eligibility, the applicable policy terms, exclusions, and the remaining annual limit. If this example policy does not specify coverage for a service, the system must state that the policy does not provide enough information to determine coverage.\n\nThis document is fictional and intended for software testing only.",
+    "source": "sample_policy.txt",
+    "chunk": 9
+  },
+  {
+    "text": "## Policy Overview\nThe example policy is a fictional health insurance policy (Policy ID: DEMO-001) created to demonstrate a claim processing system. It is an inpatient hospitalization policy. It applies to eligible inpatient hospitalization expenses of the policyholder and does not provide routine outpatient coverage.",
+    "source": "sample_policy.txt",
+    "chunk": 10
+  },
+  {
+    "text": "## Coverage Summary\nCovered: eligible inpatient hospitalization expenses, up to $5,000 per policy year.\n Not covered: outpatient consultations, prescription medicines purchased outside an eligible inpatient hospitalization, routine outpatient treatment for chronic conditions including diabetes management, insulin for routine home use, and cosmetic procedures that are not medically necessary. For services not mentioned in this policy, the policy does not provide enough information to determine coverage.",
+    "source": "sample_policy.txt",
+    "chunk": 11
+  }
+]

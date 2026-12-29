@@ -1,5 +1,6 @@
 import Nav from './pages/Nav';
 import Home from './pages/Home';
+import ChatAssistant from './components/chatAssistant';
 
 /** Public landing page shell. Role portals get their own layouts. */
 const App = () => {
@@ -8,6 +9,7 @@ const App = () => {
       <Nav />
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <Home />
+        <ChatAssistant />
       </main>
     </div>
   );

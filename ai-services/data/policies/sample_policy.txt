@@ -33,3 +33,10 @@ Potential fraud indicators must be reviewed by an authorized human reviewer. An 
 Coverage depends on eligibility, the applicable policy terms, exclusions, and the remaining annual limit. If this example policy does not specify coverage for a service, the system must state that the policy does not provide enough information to determine coverage.
 
 This document is fictional and intended for software testing only.
+
+## Policy Overview
+The example policy is a fictional health insurance policy (Policy ID: DEMO-001) created to demonstrate a claim processing system. It is an inpatient hospitalization policy. It applies to eligible inpatient hospitalization expenses of the policyholder and does not provide routine outpatient coverage.
+
+## Coverage Summary
+Covered: eligible inpatient hospitalization expenses, up to $5,000 per policy year.
+ Not covered: outpatient consultations, prescription medicines purchased outside an eligible inpatient hospitalization, routine outpatient treatment for chronic conditions including diabetes management, insulin for routine home use, and cosmetic procedures that are not medically necessary. For services not mentioned in this policy, the policy does not provide enough information to determine coverage.

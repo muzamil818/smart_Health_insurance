@@ -24,6 +24,7 @@ app.use("/api/documents", require("./routes/documentRoutes"));
 app.use("/api/fraud", require("./routes/fraudRoutes"));
 app.use("/api/notifications", require("./routes/notificationRoutes"));
 app.use("/api/admin", require("./routes/adminRoutes"));
+app.use("/api/ai", require("./routes/aiRoutes"));
 
 app.get("/", (req, res) => {
   res.json({
